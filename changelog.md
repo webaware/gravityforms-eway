@@ -2,6 +2,10 @@
 
 ## Changelog
 
+### 2.7.1 2026-12-06
+
+* fixed: undefined array key “date_created”
+
 ### 2.7.0 2026-09-06
 
 * fixed: recurring payments broken in Gravity Forms 3.0+

@@ -756,7 +756,7 @@ final class GFEwayPlugin {
 				$payment_status		= isset($lead['payment_status']) ? $lead['payment_status'] : '';
 				$authcode			= (string) gform_get_meta($lead['id'], 'authcode');
 				$beagle_score		= (string) gform_get_meta($lead['id'], 'beagle_score');
-				$date_created		= $lead['date_created'];
+				$date_created		= rgar($lead, 'date_created', '');
 			}
 			else {
 				// lead not yet saved, get values from transaction results
