@@ -8,7 +8,7 @@ Tags: gravity forms, eway, donations, payment gateway
 Requires at least: 4.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.7.0
+Stable tag: 2.7.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -186,9 +186,9 @@ Developers can use these [filter hooks to modify some Eway invoice properties](h
 
 ## Upgrade Notice
 
-### 2.7.0
+### 2.7.1
 
-fixed recurring payments broken in Gravity Forms 3.0+; fixed fatal error enqueuing scripts when form parameter is not a form
+fixed undefined array key “date_created”
 
 ## Changelog
 
@@ -196,9 +196,8 @@ fixed recurring payments broken in Gravity Forms 3.0+; fixed fatal error enqueui
 
 The full changelog for Gravity Forms Eway can be found [on GitHub](https://github.com/webaware/gravityforms-eway/blob/master/changelog.md). Recent entries:
 
-### 2.7.0
+### 2.7.1
 
-Released 2026-09-06
+Released 2026-12-06
 
-* fixed: recurring payments broken in Gravity Forms 3.0+
-* fixed: fatal error enqueuing scripts when form parameter is not a form
+* fixed: undefined array key “date_created”
